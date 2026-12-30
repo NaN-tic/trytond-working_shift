@@ -347,3 +347,36 @@ msgstr "Cancel·la"
 msgctxt "wizard_button:employee.working_shift,start,set_working_shift:"
 msgid "Done"
 msgstr "Realitza"
+
+msgctxt "model:employee.working_day,string:"
+msgid "Employee Working Day"
+msgstr "Jornada laboral de l'empleat"
+
+msgctxt "model:employee.working_day.rule,string:"
+msgid "Employee Working Day Rule"
+msgstr "Regla de jornada laboral de l'empleat"
+
+msgctxt "model:employee.working_day.start,string:"
+msgid "Employee Working Day Start"
+msgstr "Inici de la jornada laboral de l'empleat"
+
+msgctxt "model:employee.working_shift.start,string:"
+msgid "Employee Working Shift Start"
+msgstr "Inici del torn de treball de l'empleat"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_working_shift_employee_domain_confirmed"
+msgid "Confirmed"
+msgstr "Confirmat"
+
+msgctxt "model:working_shift,string:"
+msgid "Working Shift"
+msgstr "Torn de treball"
+
+msgctxt "model:working_shift.configuration,string:"
+msgid "Working Shift Configuration"
+msgstr "Configuració dels torns de treball"
+
+msgctxt "model:working_shift.configuration.sequence,string:"
+msgid "Working Shift Configuration Sequence"
+msgstr "Configuració de la seqüència de torns de treball"
