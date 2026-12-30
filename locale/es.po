@@ -184,12 +184,6 @@ msgid "All"
 msgstr "Todos"
 
 msgctxt ""
-"model:ir.action.act_window.domain,name:act_working_shift_employee_domain_confi"
-"rmed"
-msgid "Confirmed"
-msgstr "Confirmado"
-
-msgctxt ""
 "model:ir.action.act_window.domain,name:act_working_shift_employee_domain_draft"
 msgid "Draft"
 msgstr "Borrador"
@@ -351,3 +345,36 @@ msgstr "Cancelar"
 msgctxt "wizard_button:employee.working_shift,start,set_working_shift:"
 msgid "Done"
 msgstr "Realizar"
+
+msgctxt "model:employee.working_day,string:"
+msgid "Employee Working Day"
+msgstr "Jornada laboral del empleado"
+
+msgctxt "model:employee.working_day.rule,string:"
+msgid "Employee Working Day Rule"
+msgstr "Regla de jornada laboral del empleado"
+
+msgctxt "model:employee.working_day.start,string:"
+msgid "Employee Working Day Start"
+msgstr "Inicio de la jornada laboral del empleado"
+
+msgctxt "model:employee.working_shift.start,string:"
+msgid "Employee Working Shift Start"
+msgstr "Inicio del turno de trabajo del empleado"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_working_shift_employee_domain_confirmed"
+msgid "Confirmed"
+msgstr "Confirmado"
+
+msgctxt "model:working_shift,string:"
+msgid "Working Shift"
+msgstr "Turno de trabajo"
+
+msgctxt "model:working_shift.configuration,string:"
+msgid "Working Shift Configuration"
+msgstr "Configuración de los turnos de trabajo"
+
+msgctxt "model:working_shift.configuration.sequence,string:"
+msgid "Working Shift Configuration Sequence"
+msgstr "Configuración de la secuencia de turnos de trabajo"
